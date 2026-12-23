@@ -1,10 +1,10 @@
 {
- "id": "1798024442",
- "label": "RC7.40",
- "size": 53935229,
- "sha256": "039e541457516aada537da276a337a646dc69d5fc2837369e5b481af1d862ccd",
- "gzSize": 11668952,
- "file": "sanvi-1798024442.br",
- "notes": "નાની પટ્ટીમાંથી આદેશ આપો ત્યારે પણ મોટી window ખૂલે છે. Licence, આવક રજિસ્ટર, RTI, minutes અને આજનું કામ.",
- "sig": "-9ZsSIjglQazkw4sxvkpVE2Sc5_nSfZe0Lqiv8reDDN6PmE9-vtlI56JkySbieELiVyI1l-Vw-6m6fsUs7r9Cw"
+ "id": "1798027408",
+ "label": "RC7.41",
+ "size": 54560988,
+ "sha256": "5f11884d9db2002a3805befb2d3eaa88eb7b10438f373b5d95d30d07c3bc4a55",
+ "gzSize": 11735753,
+ "file": "sanvi-1798027408.br",
+ "notes": "Kids Corner માં હવે AI નથી: ફક્ત રમત, ઘડિયા અને કક્કો. Internet કે key ન હોય ત્યારે સાદા શબ્દોમાં સંદેશ. ખાલી ખાનાનું button હવે કહે છે કે શું લખવું. Email અને HTML વાંચવાનું વધુ સલામત.",
+ "sig": "3773PP2KrLVqZw5WlmX_NqyfYmFuJ5rrr3LMCCvHGOC9sxtwuIqU1YNofwhRRwHMeG7Zj0L7qh1o9z8-tuvKDA"
 }
